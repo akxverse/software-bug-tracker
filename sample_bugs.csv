@@ -1,0 +1,5 @@
+id,title,desc,priority,status,reported_by
+1,Login Error,App crashes on login with wrong password,4,New,tester1
+2,Button Hidden,Submit button not visible on mobile screen,2,Assigned,tester1
+3,Slow Load,Dashboard takes 10 seconds to load,3,In Progress,tester2
+4,Typo in Header,Homepage title has spelling mistake,1,Resolved,tester1
