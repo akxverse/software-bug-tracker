@@ -1,3 +1,8 @@
+# Runtime data files — generated when program runs
+bugs.csv
+users.pkl
+bug_report_*.csv
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
